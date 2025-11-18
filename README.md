@@ -1,7 +1,5 @@
-# ToxicDiscordBot
-.
+# 🧠 ToxicDiscordBot
 
-🧠 ToxicDiscordBot
 Discord Bot to Prevent Toxic Messages Using AI (LSTM & CNN)
 
 ToxicDiscordBot is an AI-powered moderation bot built to detect and prevent toxic messages in Discord servers.
